@@ -1,0 +1,9 @@
+venv/
+.env
+firebase_credentials.json
+__pycache__/
+uploads/
+.gemini/
+*.pyc
+.idea/
+.vscode/

@@ -1,0 +1,204 @@
+{
+    "company": {
+        "name": "E-Com Fulfillment Hub",
+        "tagline": "Rapid E-Commerce Packaging & Delivery Solutions"
+    },
+    "production": {
+        "department_name": "Order Processing & Packaging",
+        "manager": "Arjun Sharma",
+        "location": "Fulfillment Center A – Chennai",
+        "capacity_per_day": 8000,
+        "production_rate_per_day": 8000,
+        "packing_rate_per_day": 12000,
+        "machine_status": "Online",
+        "machines": [
+            {
+                "id": "M101",
+                "name": "Auto-Packer #1",
+                "status": "Running",
+                "efficiency": 94
+            },
+            {
+                "id": "M102",
+                "name": "Box Labeler #3",
+                "status": "Running",
+                "efficiency": 88
+            },
+            {
+                "id": "M103",
+                "name": "Bubble Wrap Dispenser",
+                "status": "Standby",
+                "efficiency": 0
+            },
+            {
+                "id": "M104",
+                "name": "Sorting Conveyor Line B",
+                "status": "Running",
+                "efficiency": 91
+            }
+        ],
+        "machine_capacity": 4,
+        "workers": 120,
+        "workers_on_shift": 120,
+        "shift": "Morning (6AM – 2PM)",
+        "avg_production_time_hours": 1.5,
+        "quality_pass_rate_pct": 99.2
+    },
+    "inventory": {
+        "department_name": "Warehouse Inventory",
+        "manager": "Priya Nair",
+        "location": "Warehouse B – Coimbatore",
+        "materials": [
+            {
+                "name": "Cardboard Boxes (S)",
+                "unit": "pcs",
+                "available": 15000,
+                "min_threshold": 5000,
+                "reorder_qty": 20000,
+                "supplier": "PackCo"
+            },
+            {
+                "name": "Bubble Wrap Rolls",
+                "unit": "rolls",
+                "available": 380,
+                "min_threshold": 200,
+                "reorder_qty": 800,
+                "supplier": "SafeWrap"
+            },
+            {
+                "name": "E-Com Mailers",
+                "unit": "pcs",
+                "available": 6500,
+                "min_threshold": 3000,
+                "reorder_qty": 10000,
+                "supplier": "PolyMailers"
+            },
+            {
+                "name": "Packaging Tape",
+                "unit": "rolls",
+                "available": 850,
+                "min_threshold": 500,
+                "reorder_qty": 2000,
+                "supplier": "StickyPro"
+            },
+            {
+                "name": "Fragile Labels",
+                "unit": "rolls",
+                "available": 120,
+                "min_threshold": 40,
+                "reorder_qty": 300,
+                "supplier": "LabelPrint"
+            }
+        ],
+        "cardboard": 15000,
+        "mailers": 6500,
+        "pending_po_count": 5,
+        "warehouse_capacity_pct": 85
+    },
+    "packing": {
+        "department_name": "Packing & Quality Check",
+        "manager": "Ravi Krishnan",
+        "location": "Fulfillment Center B – Hosur",
+        "rate_per_day": 12000,
+        "packing_lines": [
+            {
+                "id": "PL1",
+                "name": "Electronics Packing Line",
+                "status": "Active",
+                "output_per_hour": 500,
+                "current_queue": 1200
+            },
+            {
+                "id": "PL2",
+                "name": "Apparel Folding & Packing",
+                "status": "Active",
+                "output_per_hour": 800,
+                "current_queue": 3000
+            },
+            {
+                "id": "PL3",
+                "name": "Gift Box Assembly",
+                "status": "Scheduled",
+                "output_per_hour": 150,
+                "current_queue": 0
+            }
+        ],
+        "workers_assigned": 85,
+        "defect_rate_pct": 0.5,
+        "avg_cycle_time_mins": 5
+    },
+    "dispatch": {
+        "department_name": "Last Mile Logistics & Dispatch",
+        "manager": "Sneha Reddy",
+        "location": "Dispatch Hub – Bangalore",
+        "capacity_per_day": 10000,
+        "trucks_available": 45,
+        "avg_delivery_days": 1,
+        "vehicles": [
+            {
+                "id": "KA01-A",
+                "type": "Heavy Transport Truck",
+                "status": "Available",
+                "capacity_kg": 10000
+            },
+            {
+                "id": "KA02-B",
+                "type": "City Delivery Van",
+                "status": "In Transit",
+                "capacity_kg": 1500
+            },
+            {
+                "id": "KA03-C",
+                "type": "City Delivery Van",
+                "status": "Available",
+                "capacity_kg": 1500
+            },
+            {
+                "id": "KA04-D",
+                "type": "Electric Delivery Bike",
+                "status": "Maintenance",
+                "capacity_kg": 50
+            },
+            {
+                "id": "KA05-E",
+                "type": "Electric Delivery Bike",
+                "status": "Available",
+                "capacity_kg": 50
+            }
+        ],
+        "active_shipments": 248,
+        "on_time_delivery_pct": 98.2,
+        "pending_dispatches": 45
+    },
+    "delivery": {
+        "department_name": "Last Mile Logistics",
+        "manager": "Sneha Reddy",
+        "location": "Dispatch Hub – Bangalore",
+        "dispatch_capacity_per_day": 10000,
+        "trucks_available": 45,
+        "avg_delivery_days": 1,
+        "vehicles": [
+            {
+                "id": "KA01-A",
+                "type": "Heavy Transport Truck",
+                "status": "Available",
+                "capacity_kg": 10000
+            },
+            {
+                "id": "KA02-B",
+                "type": "City Delivery Van",
+                "status": "In Transit",
+                "capacity_kg": 1500
+            },
+            {
+                "id": "KA03-C",
+                "type": "City Delivery Van",
+                "status": "Available",
+                "capacity_kg": 1500
+            }
+        ],
+        "active_shipments": 248,
+        "on_time_delivery_pct": 98.2,
+        "pending_dispatches": 45
+    }
+}
